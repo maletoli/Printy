@@ -7,6 +7,8 @@ DefaultGroupName=Printy
 PrivilegesRequired=lowest
 OutputDir=Output
 OutputBaseFilename=Printy-Setup
+SetupIconFile=Printy.ico
+UninstallDisplayIcon={app}\Printy.exe
 
 [Files]
 Source: "dist\Printy\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
